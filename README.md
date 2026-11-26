@@ -28,20 +28,13 @@
 |:---:|:---:|:---:|:---:|
 | <img src="screenshots/10-raast-ibft.png" width="200" /> | <img src="screenshots/11-send-abroad.png" width="200" /> | <img src="screenshots/12-my-qr.png" width="200" /> | <img src="screenshots/13-tap-to-pay.png" width="200" /> |
 
-| Mobile top-up | Analytics | Savings | Loans |
+| Analytics | Loans | Budgets | Create PIN |
 |:---:|:---:|:---:|:---:|
-| <img src="screenshots/14-mobile-topup.png" width="200" /> | <img src="screenshots/15-analytics.png" width="200" /> | <img src="screenshots/16-savings.png" width="200" /> | <img src="screenshots/17-loans.png" width="200" /> |
+| <img src="screenshots/15-analytics.png" width="200" /> | <img src="screenshots/17-loans.png" width="200" /> | <img src="screenshots/18-budgets.png" width="200" /> | <img src="screenshots/02-create-pin.png" width="200" /> |
 
-| Budgets | Create PIN | Pearl theme | Pearl cards |
-|:---:|:---:|:---:|:---:|
-| <img src="screenshots/18-budgets.png" width="200" /> | <img src="screenshots/02-create-pin.png" width="200" /> | <img src="screenshots/21-home-pearl.png" width="200" /> | <img src="screenshots/22-cards-pearl.png" width="200" /> |
-
----:|:---:|:---:|
-| <img src="screenshots/payments.png" width="240" /> | <img src="screenshots/raast-ibft.png" width="240" /> | <img src="screenshots/international.png" width="240" /> |
-
-| Analytics | Mobile top-up |
+| Pearl theme | Pearl cards |
 |:---:|:---:|
-| <img src="screenshots/analytics.png" width="240" /> | <img src="screenshots/topup.png" width="240" /> |
+| <img src="screenshots/21-home-pearl.png" width="200" /> | <img src="screenshots/22-cards-pearl.png" width="200" /> |
 
 ---
 
