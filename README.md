@@ -1,3 +1,5 @@
+<p align="center"><img src="brand/vaultx-icon-512.png" width="120" alt="VaultX logo" /></p>
+
 # VaultX — Overview
 
 **An offline-first, ultra-premium digital banking app for iOS & Android — built for the Pakistani market with international payments.**
@@ -12,8 +14,29 @@
 
 ## Screenshots
 
-| Payments hub | Raast & IBFT | Send abroad |
-|:---:|:---:|:---:|
+*Release build on Android (Nothing Phone 2a), demo customer “Ayaan Malik” — all data fictional.*
+
+| Welcome | Home | 3D drawer | Lock |
+|:---:|:---:|:---:|:---:|
+| <img src="screenshots/01-welcome.png" width="200" /> | <img src="screenshots/05-home.png" width="200" /> | <img src="screenshots/06-drawer.png" width="200" /> | <img src="screenshots/20-lock.png" width="200" /> |
+
+| Accounts | Cards | Payments | History |
+|:---:|:---:|:---:|:---:|
+| <img src="screenshots/07-accounts.png" width="200" /> | <img src="screenshots/08-cards.png" width="200" /> | <img src="screenshots/09-payments.png" width="200" /> | <img src="screenshots/19-history.png" width="200" /> |
+
+| Raast & IBFT | Send abroad | My QR | Tap to Pay |
+|:---:|:---:|:---:|:---:|
+| <img src="screenshots/10-raast-ibft.png" width="200" /> | <img src="screenshots/11-send-abroad.png" width="200" /> | <img src="screenshots/12-my-qr.png" width="200" /> | <img src="screenshots/13-tap-to-pay.png" width="200" /> |
+
+| Mobile top-up | Analytics | Savings | Loans |
+|:---:|:---:|:---:|:---:|
+| <img src="screenshots/14-mobile-topup.png" width="200" /> | <img src="screenshots/15-analytics.png" width="200" /> | <img src="screenshots/16-savings.png" width="200" /> | <img src="screenshots/17-loans.png" width="200" /> |
+
+| Budgets | Create PIN | Pearl theme | Pearl cards |
+|:---:|:---:|:---:|:---:|
+| <img src="screenshots/18-budgets.png" width="200" /> | <img src="screenshots/02-create-pin.png" width="200" /> | <img src="screenshots/21-home-pearl.png" width="200" /> | <img src="screenshots/22-cards-pearl.png" width="200" /> |
+
+---:|:---:|:---:|
 | <img src="screenshots/payments.png" width="240" /> | <img src="screenshots/raast-ibft.png" width="240" /> | <img src="screenshots/international.png" width="240" /> |
 
 | Analytics | Mobile top-up |
@@ -38,9 +61,10 @@
 
 ## Design
 
-- Two themes — **Midnight** (dark, default) and **Ivory** (light) — with gold accents, Manrope + Fraunces typography
+- **Aurora Teal** colour system — **Aurora** (dark, default: deep ink-teal lit by mint → aqua → lilac gradients) and **Pearl** (light); Manrope + Fraunces typography
+- Custom logo: a vault door crossed by an “X”, in the Aurora gradient
 - 3D interface: drawer that swings the app like a door, tilt-and-flip cards, stacked wallet, cover-flow account carousel
-- Collapsible, frosted headers across the whole app; haptics; spring animations; keyboard-aware forms
+- Collapsible, frosted headers across the whole app; haptics; spring animations; keyboard-aware forms that keep the focused field and the action button above the keyboard on both iOS and Android
 
 ## Architecture
 
@@ -54,7 +78,8 @@ flowchart TD
   Crypto --> Keychain[["iOS Keychain /<br/>Android Keystore"]]
 ```
 
-- **Stack:** React Native (Expo SDK 58), TypeScript, Expo Router, Reanimated, Gesture Handler, expo-sqlite (SQLCipher)
+- **Stack:** React Native (Expo SDK 58), TypeScript, Expo Router, Reanimated, Gesture Handler, react-native-keyboard-controller, expo-sqlite (SQLCipher)
+- **Platforms:** iOS and Android (signed release APK); tested on iPhone 17 simulator and a physical Android phone
 - **No backend.** No cloud, no analytics SDKs, no paid APIs. The database is the single source of truth.
 - **Ledger:** every money movement is a balanced double-entry transaction in integer minor units, posted atomically
   with idempotency keys. Entries are append-only (enforced by database triggers); corrections are compensating reversals.
